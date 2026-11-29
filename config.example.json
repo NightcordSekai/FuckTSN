@@ -1,0 +1,8 @@
+﻿# 复制成 config.json 后填写；不要提交 config.json 本体
+{
+  "province": "广东",
+  "school": "",
+  "jitter": 0.005,
+  "readback_delay_s": 1.5,
+  "face_timeout_s": 30.0
+}

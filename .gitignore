@@ -1,0 +1,24 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本地产物：可能有账号信息，不要提交
+account.txt
+config.json
+config.local.json
+run_history.json
+plan.json
+reference.json
+logs/
+*.db
+*.sqlite3
+face.jpg
+face_images/
+*.log
